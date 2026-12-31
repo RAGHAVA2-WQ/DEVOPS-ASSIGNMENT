@@ -94,7 +94,7 @@ DEVOPS-ASSIGNMENT/
     └── git_workflow.md
 ```
 
-## Installation and execution
+## Web deployment (Streamlit)\n\nThe repository includes `app.py` for a browser-based interface. To publish it, sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub, choose **Create app**, select repository `RAGHAVA2-WQ/DEVOPS-ASSIGNMENT`, branch `main`, and main file path `app.py`, then click **Deploy**. Streamlit will provide the live `streamlit.app` URL after the build succeeds.\n\n## Installation and execution
 
 ### Requirements
 - Python 3.9 or later recommended.
